@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>疯狂动物城 · 流星雨星光画廊</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.bootcdn.net/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- 全屏流星雨+星光画布 -->
+    <canvas id="starCanvas"></canvas>
+
+    <header class="page-title">
+        <h1>🦊 Nick & Judy 🐰</h1>
+    </header>
+
+    <div class="image-gallery">
+        <div class="image-card">
+            <img src="pictures/nike.png" alt="尼克" class="gallery-img">
+            <div class="card-overlay">
+                <h3>尼克 · 王尔德</h3>
+                <i class="fas fa-search-plus zoom-icon"></i>
+            </div>
+        </div>
+        <div class="image-card">
+            <img src="pictures/zhudi.png" alt="朱迪" class="gallery-img">
+            <div class="card-overlay">
+                <h3>朱迪 · 霍普斯</h3>
+                <i class="fas fa-search-plus zoom-icon"></i>
+            </div>
+        </div>
+    </div>
+
+    <div class="preview-modal">
+        <span class="close-modal"><i class="fas fa-times"></i></span>
+        <img src="" alt="放大预览" class="preview-img">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
